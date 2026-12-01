@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<title>Happy Birthday, tehzuuu 💗</title>
+<style>
+:root{--pink:#ff8fb1;--deep:#e85d8e;--cream:#fff9f7;--ink:#684b5b;--lilac:#e9ddff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:"Trebuchet MS",system-ui,sans-serif;background:linear-gradient(145deg,#fff4f7,#fff9ef 52%,#f5efff);overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:72px 20px 55px;position:relative;isolation:isolate;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(3px);z-index:-1}
+.hero:before{width:360px;height:360px;background:#ffdce8;top:-150px;left:-120px;opacity:.7}
+.hero:after{width:420px;height:420px;background:#e9e0ff;right:-180px;bottom:-170px;opacity:.7}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:#c76a8c;font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(3rem,10vw,6.8rem);line-height:.98;margin:18px 0;color:#d95d8b;font-weight:500}
+.name{display:block;color:#9c78c9;font-style:italic}
+.subtitle{font-size:clamp(1rem,3vw,1.25rem);max-width:560px;line-height:1.7;margin:22px auto;color:#806579}
+.pill{background:#fff;border:1px solid #f5d6e2;border-radius:999px;padding:13px 22px;color:#b84d7b;box-shadow:0 8px 25px #d98ba522;transition:.2s}
+.pill:hover{transform:translateY(-3px);box-shadow:0 12px 30px #d98ba544}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.scroll-hint{position:absolute;bottom:22px;font-size:.8rem;color:#b58ca1;animation:bob 1.8s infinite}
+@keyframes bob{50%{transform:translateY(7px)}}
+section{padding:75px 18px}
+.wrap{max-width:960px;margin:auto}
+.section-title{text-align:center;font:500 clamp(2rem,6vw,3.2rem) Georgia,serif;color:#c95d88;margin:0 0 12px}
+.section-sub{text-align:center;color:#967b8d;margin:0 auto 35px;line-height:1.6}
+.card{background:#ffffffc9;border:1px solid #f5dce6;border-radius:26px;padding:clamp(22px,5vw,42px);box-shadow:0 18px 55px #ad7b9414;backdrop-filter:blur(8px)}
+.note{text-align:center;max-width:720px;margin:auto;font:1.15rem/1.9 Georgia,serif}
+.note strong{color:#d95d8b}
+.cake-area{text-align:center}
+.cake{width:210px;height:170px;margin:28px auto 18px;position:relative;cursor:pointer}
+.plate{position:absolute;bottom:0;left:0;width:210px;height:18px;background:#e9d9e1;border-radius:50%;box-shadow:0 5px 0 #d7c4cf}
+.layer{position:absolute;left:25px;width:160px;height:55px;border-radius:12px 12px 16px 16px;background:linear-gradient(#ffb6ca,#f58bab);box-shadow:inset 0 -8px #e97a9f}
+.layer.bottom{bottom:13px;height:67px}
+.layer.top{bottom:70px;left:42px;width:126px;height:42px;background:linear-gradient(#ffe0e9,#ffb2c9)}
+.icing{position:absolute;bottom:100px;left:42px;width:126px;height:15px;border-radius:50%;background:#fff0f5}
+.drip{position:absolute;bottom:89px;left:63px;width:13px;height:20px;background:#fff0f5;border-radius:0 0 9px 9px}
+.candle{position:absolute;bottom:112px;left:99px;width:12px;height:35px;border-radius:4px;background:repeating-linear-gradient(45deg,#fff 0 5px,#c9a7ec 5px 10px);z-index:2}
+.flame{position:absolute;bottom:148px;left:97px;width:16px;height:23px;background:radial-gradient(ellipse at 50% 70%,#fff8a5 0 22%,#ffad55 55%,#ff7e69 75%);border-radius:50% 50% 45% 45%;transform-origin:50% 100%;animation:flicker .7s infinite alternate}
+@keyframes flicker{to{transform:rotate(7deg) scale(.88)}}
+.cake.blown .flame{display:none}
+.hint{font-size:.9rem;color:#a18395}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.photo{min-height:180px;border-radius:20px;background:linear-gradient(145deg,#ffe2eb,#eee4ff);display:grid;place-items:center;overflow:hidden;position:relative;color:#a17c91;text-align:center;padding:12px}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo span{font-size:2rem}
+.upload{display:block;margin:20px auto 0;max-width:280px;text-align:center}
+.upload input{display:block;margin:12px auto;max-width:100%;font-size:.85rem}
+.surprise{text-align:center}
+.letter{display:none;text-align:left;max-width:680px;margin:24px auto 0;animation:appear .7s ease}
+.letter.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.letter p{font:1.08rem/1.9 Georgia,serif}
+.signature{color:#d65d8c;font:italic 1.3rem Georgia,serif}
+footer{text-align:center;padding:35px 15px 55px;color:#aa8a9c;font-size:.9rem}
+.float{position:fixed;bottom:-40px;pointer-events:none;z-index:10;animation:rise linear forwards;opacity:.8}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.balloon{position:absolute;bottom:-120px;width:44px;height:56px;border-radius:50% 50% 45% 45%;opacity:.5;animation:balloonUp 13s linear infinite}
+.balloon:after{content:"";position:absolute;left:21px;top:54px;height:65px;border-left:1px solid #d9a9bc}
+@keyframes balloonUp{to{transform:translateY(-125vh) translateX(35px)}}
+@media(max-width:650px){.gallery{grid-template-columns:1fr 1fr}.photo{min-height:145px}.gallery .photo:last-child{grid-column:span 2}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="hero" id="top">
+  <div class="balloon" style="left:8%;background:#ffc2d7;animation-delay:-3s"></div>
+  <div class="balloon" style="left:82%;background:#d8c6ff;animation-delay:-8s"></div>
+  <div class="balloon" style="left:68%;background:#ffe0a8;animation-delay:-5s"></div>
+  <div>
+    <div class="eyebrow">A little celebration, made with love</div>
+    <h1>Happy Birthday <span class="name">tehzuuu 💗</span></h1>
+    <p class="subtitle">Today deserves extra sparkle, sweet moments, and all the happiness in the world. This little page is just for you!</p>
+    <div class="hero-actions">
+      <button class="pill" onclick="document.querySelector('#message').scrollIntoView({behavior:'smooth'})">Read your message 💌</button>
+      <button class="pill" id="musicBtn" onclick="toggleMusic()">♫ Play soft music</button>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll down for your surprises ↓</div>
+</div>
+
+<section id="message">
+ <div class="wrap">
+  <h2 class="section-title">A note for you</h2>
+  <p class="section-sub">A few words for your special day</p>
+  <div class="card note">
+   <p>Dear <strong>tehzuuu 💗</strong>,</p>
+   <p>May your birthday be filled with little joys, genuine smiles, lovely surprises, and memories that make you happy whenever you look back. Keep being your wonderful self, keep dreaming big, and never forget how much light you bring to the people around you.</p>
+   <p>Wishing you a year full of new adventures, peaceful days, good health, and beautiful opportunities. You deserve a day as lovely as your heart.</p>
+   <p><strong>Happy Birthday! 🎀</strong></p>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap cake-area">
+  <h2 class="section-title">Make a little wish 🎂</h2>
+  <p class="section-sub">Tap the cake to blow out the candle!</p>
+  <div class="cake" id="cake" role="button" tabindex="0" aria-label="Blow out the birthday candle" onclick="blowCandle()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();blowCandle()}">
+   <div class="flame"></div><div class="candle"></div><div class="icing"></div><div class="drip"></div>
+   <div class="layer top"></div><div class="layer bottom"></div><div class="plate"></div>
+  </div>
+  <p class="hint" id="cakeHint">Close your eyes, make a wish, then tap the cake ✨</p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2 class="section-title">Little memories 📸</h2>
+  <p class="section-sub">Add your favourite photos to make this page even more personal.</p>
+  <div class="card">
+   <div class="gallery">
+    <div class="photo"><span>🌷<br><small>Your photo</small></span></div>
+    <div class="photo"><span>🧁<br><small>A sweet memory</small></span></div>
+    <div class="photo"><span>🌸<br><small>A happy moment</small></span></div>
+   </div>
+   <label class="upload">Choose up to 3 photos
+    <input type="file" id="photoUpload" accept="image/*" multiple>
+   </label>
+  </div>
+ </div>
+</section>
+
+<section class="surprise">
+ <div class="wrap">
+  <h2 class="section-title">One last surprise 🎁</h2>
+  <p class="section-sub">There's a little birthday letter waiting for you.</p>
+  <button class="pill" id="surpriseBtn" onclick="openLetter()">Open your surprise 💗</button>
+  <div class="card letter" id="letter">
+   <p>Hey tehzuuu,</p>
+   <p>I hope this new chapter brings you countless reasons to smile. May your plans work out, your confidence grow, and your days be surrounded by kind people and happy moments. Whatever the year brings, I hope you always find something beautiful to look forward to.</p>
+   <p>Enjoy your day, take lots of pictures, eat something delicious, and make the sweetest memories!</p>
+   <p class="signature">With warm wishes, always 💗</p>
+  </div>
+ </div>
+</section>
+
+<footer>Made especially for tehzuuu 💗 · Happy Birthday 🎂</footer>
+<script>
+let audioCtx=null, musicTimer=null, noteIndex=0, musicOn=false;
+const melody=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46];
+function playNote(){
+ if(!audioCtx||!musicOn)return;
+ const osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
+ osc.type='sine'; osc.frequency.value=melody[noteIndex++%melody.length];
+ gain.gain.setValueAtTime(.0001,audioCtx.currentTime);
+ gain.gain.exponentialRampToValueAtTime(.055,audioCtx.currentTime+.04);
+ gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.42);
+ osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.45);
+}
+function toggleMusic(){
+ const btn=document.getElementById('musicBtn');
+ if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+ if(audioCtx.state==='suspended')audioCtx.resume();
+ musicOn=!musicOn;
+ if(musicOn){playNote();musicTimer=setInterval(playNote,520);btn.textContent='♫ Pause soft music'}
+ else{clearInterval(musicTimer);btn.textContent='♫ Play soft music'}
+}
+function confetti(){
+ const symbols=['💗','✨','🌸','🎉','💕'];
+ for(let i=0;i<34;i++){
+  const el=document.createElement('span');el.className='float';
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';el.style.fontSize=(16+Math.random()*20)+'px';
+  el.style.animationDuration=(3+Math.random()*3)+'s';
+  document.body.appendChild(el);setTimeout(()=>el.remove(),6500);
+ }
+}
+function blowCandle(){
+ const cake=document.getElementById('cake');
+ if(cake.classList.contains('blown'))return;
+ cake.classList.add('blown');
+ document.getElementById('cakeHint').textContent='Wish made! May it come true ✨';
+ confetti();
+}
+function openLetter(){
+ document.getElementById('letter').classList.add('show');
+ document.getElementById('surpriseBtn').textContent='Surprise opened 💗';
+ confetti();
+}
+document.getElementById('photoUpload').addEventListener('change',function(e){
+ const files=[...e.target.files].slice(0,3), slots=document.querySelectorAll('.photo');
+ files.forEach((file,i)=>{
+  if(!file.type.startsWith('image/'))return;
+  const reader=new FileReader();
+  reader.onload=ev=>{slots[i].innerHTML='';const img=document.createElement('img');img.src=ev.target.result;img.alt='Added birthday memory';slots[i].appendChild(img)};
+  reader.readAsDataURL(file);
+ });
+});
+setInterval(()=>{if(Math.random()>.25){const el=document.createElement('span');el.className='float';el.textContent=Math.random()>.5?'♡':'✦';el.style.left=Math.random()*100+'vw';el.style.color=Math.random()>.5?'#ed8caf':'#b59adf';el.style.fontSize=(18+Math.random()*15)+'px';el.style.animationDuration=(7+Math.random()*5)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),13000)}},1200);
+</script>
+</body>
+</html>
